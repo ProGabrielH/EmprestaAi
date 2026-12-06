@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "titulo": "Engenharia de Software Moderna",
+    "autor": "Marco Tulio Valente",
+    "disponivel": true
+  },
+  {
+    "id": 2,
+    "titulo": "Clean Code",
+    "autor": "Robert C. Martin",
+    "disponivel": false
+  },
+  {
+    "id": 3,
+    "titulo": "O Programador Pragmático",
+    "autor": "Andrew Hunt",
+    "disponivel": false
+  },
+  {
+    "id": 4,
+    "titulo": "Arquitetura Limpa",
+    "autor": "Robert C. Martin",
+    "disponivel": false
+  },
+  {
+    "id": 5,
+    "titulo": "Introdução a Testes de Software",
+    "autor": "Desconhecido",
+    "disponivel": false
+  },
+  {
+    "id": 6,
+    "titulo": "Domain-Driven Design",
+    "autor": "Eric Evans",
+    "disponivel": true
+  }
+]

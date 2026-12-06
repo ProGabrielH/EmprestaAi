@@ -1,0 +1,19 @@
+# Ambiente virtual Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+*.pem
+*.key
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
+spec.md

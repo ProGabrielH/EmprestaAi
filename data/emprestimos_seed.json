@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "livro_id": 2,
+    "usuario_id": 2,
+    "data_emprestimo": "2026-12-01",
+    "data_prevista_devolucao": "2026-12-08",
+    "data_devolucao": null,
+    "multa": 0.0,
+    "status": "ATIVO"
+  },
+  {
+    "id": 2,
+    "livro_id": 3,
+    "usuario_id": 2,
+    "data_emprestimo": "2026-12-01",
+    "data_prevista_devolucao": "2026-12-08",
+    "data_devolucao": null,
+    "multa": 0.0,
+    "status": "ATIVO"
+  },
+  {
+    "id": 3,
+    "livro_id": 4,
+    "usuario_id": 2,
+    "data_emprestimo": "2026-12-01",
+    "data_prevista_devolucao": "2026-12-08",
+    "data_devolucao": null,
+    "multa": 0.0,
+    "status": "ATIVO"
+  },
+  {
+    "id": 4,
+    "livro_id": 5,
+    "usuario_id": 3,
+    "data_emprestimo": "2026-01-03",
+    "data_prevista_devolucao": "2026-01-10",
+    "data_devolucao": null,
+    "multa": 0.0,
+    "status": "ATIVO"
+  }
+]
